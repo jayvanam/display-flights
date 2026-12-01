@@ -1,6 +1,6 @@
 """Vendored destination / region / airport tables. GENERATED — do not edit.
 
-Regenerate with:  ./sync_catalog.py    (source: flights@c09cd89)
+Regenerate with:  ./sync_catalog.py    (source: flights@b8c1e14)
 
 Hand edits are overwritten and will fail tests/test_catalog.py. To change how
 a destination is filed, edit _LONGHAUL_REGIONS in sync_catalog.py and re-run.
@@ -112,7 +112,7 @@ DESTINATIONS = (
     ("Bali", "asia", ("DPS",)),
     ("Maldives", "asia", ("MLE",)),
     ("Sri Lanka", "asia", ("CMB",)),
-    ("Angkor Wat", "asia", ("REP",)),
+    ("Angkor Wat", "asia", ("SAI",)),
     ("South Korea", "asia", ("ICN", "GMP")),
     ("Hong Kong", "asia", ("HKG",)),
     ("China", "asia", ("PEK", "PVG", "PKX")),
@@ -285,9 +285,9 @@ AIRPORTS = {
     "PVR": "Puerto Vallarta, Mexico",
     "RAK": "Marrakesh, Morocco",
     "REC": "Recife, Brazil",
-    "REP": "Siem Reap, Cambodia",
     "RGN": "Yangon, Myanmar",
     "RTB": "Roatan, Honduras",
+    "SAI": "Siem Reap, Cambodia",
     "SAN": "San Diego, CA",
     "SAP": "San Pedro Sula, Honduras",
     "SAW": "Istanbul, Turkey",
