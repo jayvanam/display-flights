@@ -1,7 +1,7 @@
 <title>Bucket List Fares</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="9 fare alerts from the last 24 hours, grouped by sale.">
+<meta name="description" content="18 fare alerts from the last 24 hours, grouped by sale.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Fares">
@@ -523,7 +523,7 @@ body {
       <div class="titlebar-id">
         <h1>Fares</h1>
         <!-- Rewritten by the live render; the baked values describe the fallback. -->
-        <p class="sub" id="sub">5 sales from 9 alerts &middot; last 24 h</p>
+        <p class="sub" id="sub">9 sales from 18 alerts &middot; last 24 h</p>
       </div>
       <!-- Both controls pinned to the top-right corner. History ships HIDDEN and is
            unhidden by script: the archive is a live Supabase read, so with JS off it
@@ -540,9 +540,10 @@ body {
          a segmented pill here would put the button language straight back. -->
     <div class="tab-bar">
       <div class="tabs" role="tablist" aria-label="Region">
-      <button class="tab" type="button" role="tab" data-region="all" aria-selected="true">All<span class="n">5</span></button>
-      <button class="tab" type="button" role="tab" data-region="domestic" aria-selected="false">Domestic<span class="n">4</span></button>
+      <button class="tab" type="button" role="tab" data-region="all" aria-selected="true">All<span class="n">9</span></button>
+      <button class="tab" type="button" role="tab" data-region="domestic" aria-selected="false">Domestic<span class="n">6</span></button>
       <button class="tab" type="button" role="tab" data-region="asia" aria-selected="false">Asia<span class="n">1</span></button>
+      <button class="tab" type="button" role="tab" data-region="hawaii" aria-selected="false">Hawaii<span class="n">2</span></button>
       </div>
       <div class="sort" role="group" aria-label="Sort order">
         <button class="sort-opt" type="button" id="sort-best"
@@ -588,6 +589,22 @@ body {
           <li><a class="chip" href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMzBqBRIDREFMcgUSA01DTxoaEgoyMDI3LTAyLTAzagUSA01DT3IFEgNEQUxAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" title="WN" aria-label="Open DAL to MCO, $117, WN, on Google Flights"><span class="chip-route">DAL&nbsp;&rarr;&nbsp;MCO</span><span class="chip-price">$117</span></a></li>
         </ul>
       </article>
+      <article class="card tier-t1" data-region="domestic" data-sent="2026-12-16T23:47:51.894176+00:00" data-price="43" data-tier="t1">
+        <header class="card-head">
+          <div class="card-id">
+            <h2>New Orleans</h2>
+            <p class="cities"><span class="codes">MSY</span></p>
+          </div>
+          <div class="card-price">
+            <span class="price">$43</span>
+          </div>
+        </header>
+        <p class="dates">Sun 10 Jan &rarr; Wed 13 Jan<span class="dot">·</span>3 nights<span class="dot">·</span><span class="airline">F9</span></p>
+        <div class="card-foot">
+          <span class="badge">Exceptional</span>
+          <a class="origin-note solo" href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTBqBRIDREZXcgUSA01TWRoaEgoyMDI3LTAxLTEzagUSA01TWXIFEgNERldAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" aria-label="Open DFW to MSY on Google Flights">DFW&nbsp;&rarr;&nbsp;MSY</a><span class="when" title="16 Dec, 23:47 UTC">12m ago</span>
+        </div>
+      </article>
       <article class="card tier-t1" data-region="domestic" data-sent="2026-12-16T00:11:39.367294+00:00" data-price="53" data-tier="t1">
         <header class="card-head">
           <div class="card-id">
@@ -623,6 +640,68 @@ body {
           <span class="badge">Exceptional</span>
           <a class="origin-note solo" href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDQtMDlqBRIDREFMcgUSA01DTxoaEgoyMDI3LTA0LTEzagUSA01DT3IFEgNEQUxAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" aria-label="Open DAL to MCO on Google Flights">DAL&nbsp;&rarr;&nbsp;MCO</a><span class="when" title="16 Dec, 00:11 UTC">23h ago</span>
         </div>
+      </article>
+      <article class="card tier-t1" data-region="domestic" data-sent="2026-12-16T23:47:52.272221+00:00" data-price="173" data-tier="t1">
+        <header class="card-head">
+          <div class="card-id">
+            <h2>Jackson Hole</h2>
+            <p class="cities"><span class="codes">JAC</span></p>
+          </div>
+          <div class="card-price">
+            <span class="price">$173</span>
+          </div>
+        </header>
+        <p class="dates">Sun 10 Jan &rarr; Thu 14 Jan<span class="dot">·</span>4 nights<span class="dot">·</span><span class="airline">DL</span></p>
+        <div class="card-foot">
+          <span class="badge">Exceptional</span>
+          <span class="origin-note">2 origins</span><span class="when" title="16 Dec, 23:47 UTC">12m ago</span>
+        </div>
+        <ul class="chips">
+          <li><a class="chip is-best" href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTBqBRIDTURXcgUSA0pBQxoaEgoyMDI3LTAxLTE0agUSA0pBQ3IFEgNNRFdAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" title="DL" aria-label="Open MDW to JAC, $173, DL, on Google Flights"><span class="chip-route">MDW&nbsp;&rarr;&nbsp;JAC</span><span class="chip-price">$173</span></a></li>
+          <li><a class="chip" href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMTBqBRIDT1JEcgUSA0pBQxoaEgoyMDI3LTAxLTE0agUSA0pBQ3IFEgNPUkRAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" title="DL" aria-label="Open ORD to JAC, $173, DL, on Google Flights"><span class="chip-route">ORD&nbsp;&rarr;&nbsp;JAC</span><span class="chip-price">$173</span></a></li>
+        </ul>
+      </article>
+      <article class="card tier-t1" data-region="hawaii" data-sent="2026-12-16T23:47:52.718222+00:00" data-price="267" data-tier="t1">
+        <header class="card-head">
+          <div class="card-id">
+            <h2>Hawaii</h2>
+            <p class="cities">Maui · Kauai · Honolulu <span class="codes">HNL LIH OGG</span></p>
+          </div>
+          <div class="card-price">
+            <span class="price">$267</span><span class="spread">to $364</span>
+          </div>
+        </header>
+        <p class="dates">Tue 9 Feb &rarr; Tue 16 Feb<span class="dot">·</span>7 nights<span class="dot">·</span><span class="airline">DL</span></p>
+        <div class="card-foot">
+          <span class="badge">Exceptional</span>
+          <span class="origin-note">4 origins</span><span class="when" title="16 Dec, 23:47 UTC">12m ago</span>
+        </div>
+        <ul class="chips">
+          <li><a class="chip is-best" href="https://www.google.com/travel/flights/search?tfs=Gi8SCjIwMjctMDItMDlqBRIDTEFYcgUSA0hOTHIFEgNPR0dyBRIDS09BcgUSA0xJSBovEgoyMDI3LTAyLTE2agUSA0hOTGoFEgNPR0dqBRIDS09BagUSA0xJSHIFEgNMQVhAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" title="DL" aria-label="Open LAX to OGG, $267, DL, on Google Flights"><span class="chip-route">LAX&nbsp;&rarr;&nbsp;OGG</span><span class="chip-price">$267</span></a></li>
+          <li><a class="chip" href="https://www.google.com/travel/flights/search?tfs=Gi8SCjIwMjctMDItMDlqBRIDU0ZPcgUSA0hOTHIFEgNPR0dyBRIDS09BcgUSA0xJSBovEgoyMDI3LTAyLTE2agUSA0hOTGoFEgNPR0dqBRIDS09BagUSA0xJSHIFEgNTRk9AAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" title="UA" aria-label="Open SFO to LIH, $277, UA, on Google Flights"><span class="chip-route">SFO&nbsp;&rarr;&nbsp;LIH</span><span class="chip-price">$277</span></a></li>
+          <li><a class="chip" href="https://www.google.com/travel/flights/search?tfs=Gi8SCjIwMjctMDItMDlqBRIDREZXcgUSA0hOTHIFEgNPR0dyBRIDS09BcgUSA0xJSBovEgoyMDI3LTAyLTE2agUSA0hOTGoFEgNPR0dqBRIDS09BagUSA0xJSHIFEgNERldAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" title="DL" aria-label="Open DFW to LIH, $350, DL, on Google Flights"><span class="chip-route">DFW&nbsp;&rarr;&nbsp;LIH</span><span class="chip-price">$350</span></a></li>
+          <li><a class="chip" href="https://www.google.com/travel/flights/search?tfs=Gi8SCjIwMjctMDItMDlqBRIDRVdScgUSA0hOTHIFEgNPR0dyBRIDS09BcgUSA0xJSBovEgoyMDI3LTAyLTE2agUSA0hOTGoFEgNPR0dqBRIDS09BagUSA0xJSHIFEgNFV1JAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" title="AA" aria-label="Open EWR to HNL, $364, AA, on Google Flights"><span class="chip-route">EWR&nbsp;&rarr;&nbsp;HNL</span><span class="chip-price">$364</span></a></li>
+        </ul>
+      </article>
+      <article class="card tier-t1" data-region="hawaii" data-sent="2026-12-16T23:47:52.730925+00:00" data-price="297" data-tier="t1">
+        <header class="card-head">
+          <div class="card-id">
+            <h2>Hawaii</h2>
+            <p class="cities">Maui · Kona <span class="codes">KOA OGG</span></p>
+          </div>
+          <div class="card-price">
+            <span class="price">$297</span><span class="spread">to $298</span>
+          </div>
+        </header>
+        <p class="dates">Thu 11 Mar &rarr; Thu 18 Mar<span class="dot">·</span>7 nights<span class="dot">·</span><span class="airline">AA</span></p>
+        <div class="card-foot">
+          <span class="badge">Exceptional</span>
+          <span class="origin-note">2 origins</span><span class="when" title="16 Dec, 23:47 UTC">12m ago</span>
+        </div>
+        <ul class="chips">
+          <li><a class="chip is-best" href="https://www.google.com/travel/flights/search?tfs=Gi8SCjIwMjctMDMtMTFqBRIDTEFYcgUSA0hOTHIFEgNPR0dyBRIDS09BcgUSA0xJSBovEgoyMDI3LTAzLTE4agUSA0hOTGoFEgNPR0dqBRIDS09BagUSA0xJSHIFEgNMQVhAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" title="AA" aria-label="Open LAX to OGG, $297, AA, on Google Flights"><span class="chip-route">LAX&nbsp;&rarr;&nbsp;OGG</span><span class="chip-price">$297</span></a></li>
+          <li><a class="chip" href="https://www.google.com/travel/flights/search?tfs=Gi8SCjIwMjctMDMtMTFqBRIDU0ZPcgUSA0hOTHIFEgNPR0dyBRIDS09BcgUSA0xJSBovEgoyMDI3LTAzLTE4agUSA0hOTGoFEgNPR0dqBRIDS09BagUSA0xJSHIFEgNTRk9AAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" title="UA" aria-label="Open SFO to KOA, $298, UA, on Google Flights"><span class="chip-route">SFO&nbsp;&rarr;&nbsp;KOA</span><span class="chip-price">$298</span></a></li>
+        </ul>
       </article>
       <article class="card tier-t3" data-region="domestic" data-sent="2026-12-16T00:11:39.824843+00:00" data-price="38" data-tier="t3">
         <header class="card-head">
@@ -675,8 +754,8 @@ body {
   </section>
 
   <footer class="foot">
-    <p>Newest alert <b id="newest">16 Dec, 00:11 UTC</b> &middot; <span id="built">built
-      <b>16 Dec, 23:40 UTC</b></span></p>
+    <p>Newest alert <b id="newest">16 Dec, 23:47 UTC</b> &middot; <span id="built">built
+      <b>17 Dec, 00:00 UTC</b></span></p>
     <p id="foot-note">One card per destination and date pair; each pill is one origin that
       alerted, cheapest first. Tap a pill to open it on Google Flights. Prices are
       round trip, as seen at scrape time.</p>
