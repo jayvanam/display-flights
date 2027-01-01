@@ -1,7 +1,7 @@
 <title>Bucket List Fares</title>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
-<meta name="description" content="8 fare alerts from the last 24 hours, grouped by sale.">
+<meta name="description" content="11 fare alerts from the last 24 hours, grouped by sale.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Fares">
@@ -523,7 +523,7 @@ body {
       <div class="titlebar-id">
         <h1>Fares</h1>
         <!-- Rewritten by the live render; the baked values describe the fallback. -->
-        <p class="sub" id="sub">8 sales from 8 alerts &middot; last 24 h</p>
+        <p class="sub" id="sub">11 sales from 11 alerts &middot; last 24 h</p>
       </div>
       <!-- Both controls pinned to the top-right corner. History ships HIDDEN and is
            unhidden by script: the archive is a live Supabase read, so with JS off it
@@ -540,12 +540,12 @@ body {
          a segmented pill here would put the button language straight back. -->
     <div class="tab-bar">
       <div class="tabs" role="tablist" aria-label="Region">
-      <button class="tab" type="button" role="tab" data-region="all" aria-selected="true">All<span class="n">8</span></button>
-      <button class="tab" type="button" role="tab" data-region="domestic" aria-selected="false">Domestic<span class="n">4</span></button>
+      <button class="tab" type="button" role="tab" data-region="all" aria-selected="true">All<span class="n">11</span></button>
+      <button class="tab" type="button" role="tab" data-region="domestic" aria-selected="false">Domestic<span class="n">6</span></button>
       <button class="tab" type="button" role="tab" data-region="caribbean" aria-selected="false">Caribbean &amp; Mexico<span class="n">1</span></button>
       <button class="tab" type="button" role="tab" data-region="asia" aria-selected="false">Asia<span class="n">1</span></button>
       <button class="tab" type="button" role="tab" data-region="southamerica" aria-selected="false">South America<span class="n">1</span></button>
-      <button class="tab" type="button" role="tab" data-region="oceania" aria-selected="false">Oceania<span class="n">1</span></button>
+      <button class="tab" type="button" role="tab" data-region="oceania" aria-selected="false">Oceania<span class="n">2</span></button>
       </div>
       <div class="sort" role="group" aria-label="Sort order">
         <button class="sort-opt" type="button" id="sort-best"
@@ -618,6 +618,38 @@ body {
           <a class="origin-note solo" href="https://www.google.com/travel/flights/search?tfs=GlISCjIwMjctMDQtMjZqBRIDU0ZPcgUSA0JLS3IFEgNETUtyBRIDU0dOcgUSA0hBTnIFEgNLVUxyBRIDU0lOcgUSA0NHS3IFEgNNTkxyBRIDUkdOGlISCjIwMjctMDUtMDFqBRIDQktLagUSA0RNS2oFEgNTR05qBRIDSEFOagUSA0tVTGoFEgNTSU5qBRIDQ0dLagUSA01OTGoFEgNSR05yBRIDU0ZPQAFIAZgBAQ&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" aria-label="Open SFO to SIN on Google Flights">SFO&nbsp;&rarr;&nbsp;SIN</a><span class="when" title="1 Jan, 15:41 UTC">7h ago</span>
         </div>
       </article>
+      <article class="card tier-t4" data-region="domestic" data-sent="2027-01-01T23:26:44.136846+00:00" data-price="39" data-tier="t4">
+        <header class="card-head">
+          <div class="card-id">
+            <h2>Las Vegas</h2>
+            <p class="cities"><span class="codes">LAS</span></p>
+          </div>
+          <div class="card-price">
+            <span class="price">$39</span>
+          </div>
+        </header>
+        <p class="dates">Tue 2 Mar &rarr; Sat 6 Mar<span class="dot">·</span>4 nights<span class="dot">·</span><span class="airline">F9</span></p>
+        <div class="card-foot">
+          <span class="badge">Good</span>
+          <a class="origin-note solo" href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDMtMDJqBRIDREZXcgUSA0xBUxoaEgoyMDI3LTAzLTA2agUSA0xBU3IFEgNERldAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" aria-label="Open DFW to LAS on Google Flights">DFW&nbsp;&rarr;&nbsp;LAS</a><span class="when" title="1 Jan, 23:26 UTC">13m ago</span>
+        </div>
+      </article>
+      <article class="card tier-t4" data-region="domestic" data-sent="2027-01-01T23:26:43.797959+00:00" data-price="49" data-tier="t4">
+        <header class="card-head">
+          <div class="card-id">
+            <h2>Orlando</h2>
+            <p class="cities"><span class="codes">MCO</span></p>
+          </div>
+          <div class="card-price">
+            <span class="price">$49</span>
+          </div>
+        </header>
+        <p class="dates">Sun 31 Jan &rarr; Wed 3 Feb<span class="dot">·</span>3 nights<span class="dot">·</span><span class="airline">F9</span></p>
+        <div class="card-foot">
+          <span class="badge">Good</span>
+          <a class="origin-note solo" href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMzFqBRIDREZXcgUSA01DTxoaEgoyMDI3LTAyLTAzagUSA01DT3IFEgNERldAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" aria-label="Open DFW to MCO on Google Flights">DFW&nbsp;&rarr;&nbsp;MCO</a><span class="when" title="1 Jan, 23:26 UTC">13m ago</span>
+        </div>
+      </article>
       <article class="card tier-t4" data-region="domestic" data-sent="2027-01-01T03:56:03.948909+00:00" data-price="66" data-tier="t4">
         <header class="card-head">
           <div class="card-id">
@@ -663,7 +695,7 @@ body {
         <p class="dates">Tue 26 Jan &rarr; Tue 2 Feb<span class="dot">·</span>7 nights<span class="dot">·</span><span class="airline">WN</span></p>
         <div class="card-foot">
           <span class="badge">Error fare · unverified</span>
-          <a class="origin-note solo" href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjZqBRIDTURXcgUSA1NKVRoaEgoyMDI3LTAyLTAyagUSA1NKVXIFEgNNRFdAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" aria-label="Open MDW to SJU on Google Flights">MDW&nbsp;&rarr;&nbsp;SJU</a><span class="when" title="1 Jan, 01:20 UTC">21h ago</span>
+          <a class="origin-note solo" href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDEtMjZqBRIDTURXcgUSA1NKVRoaEgoyMDI3LTAyLTAyagUSA1NKVXIFEgNNRFdAAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" aria-label="Open MDW to SJU on Google Flights">MDW&nbsp;&rarr;&nbsp;SJU</a><span class="when" title="1 Jan, 01:20 UTC">22h ago</span>
         </div>
       </article>
       <article class="card tier-t4" data-region="southamerica" data-sent="2027-01-01T15:41:00.186029+00:00" data-price="364" data-tier="t4">
@@ -680,6 +712,22 @@ body {
         <div class="card-foot">
           <span class="badge">Good</span>
           <a class="origin-note solo" href="https://www.google.com/travel/flights/search?tfs=GiESCjIwMjctMDMtMThqBRIDTUlBcgUSA0NVWnIFEgNMSU0aIRIKMjAyNy0wMy0yMmoFEgNDVVpqBRIDTElNcgUSA01JQUABSAGYAQE&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" aria-label="Open MIA to LIM on Google Flights">MIA&nbsp;&rarr;&nbsp;LIM</a><span class="when" title="1 Jan, 15:41 UTC">7h ago</span>
+        </div>
+      </article>
+      <article class="card tier-t4" data-region="oceania" data-sent="2027-01-01T23:26:43.471033+00:00" data-price="619" data-tier="t4">
+        <header class="card-head">
+          <div class="card-id">
+            <h2>Tahiti</h2>
+            <p class="cities">Papeete <span class="codes">PPT</span></p>
+          </div>
+          <div class="card-price">
+            <span class="price">$619</span>
+          </div>
+        </header>
+        <p class="dates">Sat 1 May &rarr; Sat 8 May<span class="dot">·</span>7 nights<span class="dot">·</span><span class="airline">Delta, Air France</span></p>
+        <div class="card-foot">
+          <span class="badge">Good</span>
+          <a class="origin-note solo" href="https://www.google.com/travel/flights/search?tfs=GhoSCjIwMjctMDUtMDFqBRIDU0ZPcgUSA1BQVBoaEgoyMDI3LTA1LTA4agUSA1BQVHIFEgNTRk9AAUgBmAEB&amp;hl=en&amp;curr=USD" target="_blank" rel="noopener" aria-label="Open SFO to PPT on Google Flights">SFO&nbsp;&rarr;&nbsp;PPT</a><span class="when" title="1 Jan, 23:26 UTC">13m ago</span>
         </div>
       </article>
       <article class="card tier-t4" data-region="oceania" data-sent="2027-01-01T15:41:00.918209+00:00" data-price="674" data-tier="t4">
@@ -713,8 +761,8 @@ body {
   </section>
 
   <footer class="foot">
-    <p>Newest alert <b id="newest">1 Jan, 15:41 UTC</b> &middot; <span id="built">built
-      <b>1 Jan, 23:20 UTC</b></span></p>
+    <p>Newest alert <b id="newest">1 Jan, 23:26 UTC</b> &middot; <span id="built">built
+      <b>1 Jan, 23:40 UTC</b></span></p>
     <p id="foot-note">One card per destination and date pair; each pill is one origin that
       alerted, cheapest first. Tap a pill to open it on Google Flights. Prices are
       round trip, as seen at scrape time.</p>
